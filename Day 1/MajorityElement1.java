@@ -35,6 +35,7 @@ class MajorityElement1
 {
     public int majorityElement(int[] nums)
     {
+        int n = nums.length;
         int candidate = nums[0];
         int count = 0;
 
@@ -53,6 +54,20 @@ class MajorityElement1
             }
 
         }
-        return candidate;
+
+        int freq = 0;
+
+        for(int i : nums)
+        {
+            if(i == candidate)
+                freq++;
+
+        }
+            if(freq > (n /2))
+                return candidate;
+
+            else
+                return -1;
+
     }
 }
