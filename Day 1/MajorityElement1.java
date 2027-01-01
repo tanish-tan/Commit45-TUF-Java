@@ -67,7 +67,7 @@ class MajorityElement1
                 return candidate;
 
             else
-                return -1;
+                return 0;
 
     }
 }
