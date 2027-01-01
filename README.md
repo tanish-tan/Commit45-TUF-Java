@@ -8,7 +8,7 @@ Most of these problems are above my current level, so I'm treating each day as l
 Legend: `[ ]` Not done · `[x]` Done · `[x] ⭐` Done & Starred (important)
 
 ### Day 01
-- Q1: `[ ]` / `[x]` / `[x] ⭐` — Majority Element I
+- Q1: `[x]` — Majority Element I (Moore's Voting Algorithm)
 - Q2: `[ ]` / `[x]` / `[x] ⭐` — Kadane's Algorithm
 - Q3: `[ ]` / `[x]` / `[x] ⭐` — Majority Element II
 - Q4: `[ ]` / `[x]` / `[x] ⭐` — Maximum Product Subarray in an Array
