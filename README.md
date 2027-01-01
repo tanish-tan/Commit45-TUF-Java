@@ -9,9 +9,9 @@ Legend: `[ ]` Not done · `[x]` Done · `[x] ⭐` Done & Starred (important)
 
 ### Day 01
 - Q1: `[x]` — Majority Element I (Moore's Voting Algorithm)
-- Q2: `[ ]` / `[x]` / `[x] ⭐` — Kadane's Algorithm
-- Q3: `[ ]` / `[x]` / `[x] ⭐` — Majority Element II
-- Q4: `[ ]` / `[x]` / `[x] ⭐` — Maximum Product Subarray in an Array
+- Q2: `[x]` — Kadane's Algorithm
+- Q3: `[x] ⭐` — Majority Element II
+- Q4: `[x]` — Maximum Product Subarray in an Array
 
 ### Day 02
 - Q1: `[ ]` / `[x]` / `[x] ⭐` — Problem Name
