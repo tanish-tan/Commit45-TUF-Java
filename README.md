@@ -9,7 +9,7 @@ Legend: `[ ]` Not done · `[x]` Done · `[x] ⭐` Done & Starred (important)
 
 ### Day 01
 - Q1: `[ ]` / `[x]` / `[x] ⭐` — Majority Element I
-- Q2: `[ ]` / `[x]` / `[x] ⭐` — Kadane's Algorithem
+- Q2: `[ ]` / `[x]` / `[x] ⭐` — Kadane's Algorithm
 - Q3: `[ ]` / `[x]` / `[x] ⭐` — Majority Element II
 - Q4: `[ ]` / `[x]` / `[x] ⭐` — Maximum Product Subarray in an Array
 
