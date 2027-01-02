@@ -14,10 +14,10 @@ Legend: `[ ]` Not done · `[x]` Done · `[x] ⭐` Done & Starred (important)
 - Q4: `[x]` — Maximum Product Subarray in an Array
 
 ### Day 02
-- Q1: `[ ]` / `[x]` / `[x] ⭐` — Problem Name
-- Q2: `[ ]` / `[x]` / `[x] ⭐` — Problem Name
-- Q3: `[ ]` / `[x]` / `[x] ⭐` — Problem Name
-- Q4: `[ ]` / `[x]` / `[x] ⭐` — Problem Name
+- Q1: `[x]` — Sort an array of 0's 1's and 2's
+- Q2: `[ ]` / `[x]` / `[x] ⭐` — 3 Sum
+- Q3: `[ ]` / `[x]` / `[x] ⭐` — Next Permutation
+- Q4: `[ ]` / `[x]` / `[x] ⭐` — 4 Sum
 
 ### Day 03
 - Q1: `[ ]` / `[x]` / `[x] ⭐` — Problem Name
